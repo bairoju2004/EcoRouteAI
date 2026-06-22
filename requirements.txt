@@ -1,0 +1,27 @@
+# Core data handling
+pandas
+numpy
+scikit-learn
+xgboost
+
+# Geospatial (install these via conda-forge on Windows, not pip)
+# conda install -c conda-forge osmnx geopandas networkx
+osmnx
+geopandas
+networkx
+geopy
+
+# Dashboard / visualization
+streamlit
+folium
+streamlit-folium
+matplotlib
+seaborn
+
+# NLP
+transformers
+torch
+
+# Utilities
+requests
+joblib
